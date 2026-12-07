@@ -41,24 +41,3 @@ with open(ROOT / "input.txt", "r", encoding="utf-8") as file:
 
     print(sum)
         
-    
-#    sum =  (counts.get('r') * 6) \
-#        + ((counts.get('v')-1) * 6) + 5  \
-#            + ((counts.get('b')-1) * 6)  \
-#                + ((counts.get('g')-1) * 6) \
-#                    + ((counts.get('y')-1) * 6)
-#                        + ((counts.get('o')-1) * 6)
-
-    #for i in line:
-    #    print(i)
-    #    next_index = order.index(i)
-    #    if next_index > prev_index:
-    #        sum += (next_index - prev_index)
-    #    elif next_index == prev_index:
-    #        sum += 6
-    #    else:
-    #        sum += 5-prev_index+next_index+1
-    #    prev_index = next_index
-#print(sum)
-
-
